@@ -1,0 +1,39 @@
+![](https://github.com/Zainal17/CapstoneProject/blob/master/Effort%20E.Table.png)
+
+Sprint 1 : 
+* Create Home Screen
+* Create job vacancy interface
+* Internship program interface
+* Valuable project recommendation interface
+* Integrating all interface
+* General Info interface
+* Login Screen
+
+Total Effort = 43
+
+All finished!
+
+---
+
+Sprint 2 : 
+1. Connect Firebase to Apps
+2. Connect forgot password to email
+3. Create forgot password interface
+4. Connect Login with firebase
+5. Create profile page layout
+6. Create Project List
+7. Internship List 
+8. Job Vacancy List
+9. Alumni List 
+
+Total Effort : 54
+
+Finished Backlog : 
+* Create Project List
+* Internship List
+* Job Vacancy List
+* Alumni List
+
+Total Effort Finished : 20
+
+Effort left : 34
