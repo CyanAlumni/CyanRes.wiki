@@ -1,4 +1,4 @@
-![](https://github.com/Zainal17/CapstoneProject/blob/master/Effort%20E.Table.png)
+![](https://github.com/Zainal17/CapstoneProject/blob/master/Newest%20Effort%20E.%20Table.png)
 
 Sprint 1 : 
 * Create Home Screen
